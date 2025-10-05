@@ -84,3 +84,6 @@ themeToggle.addEventListener("click", () => {
   themeToggle.textContent = document.body.classList.contains("dark")
     
 });
+
+// Updated stopwatch logic -Okoronkwo Nnamdi Paschal
+console.log ("stopwatch script loaded successfully!");
