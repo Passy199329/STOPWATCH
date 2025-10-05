@@ -8,7 +8,7 @@
 
 /* Light theme (default) */
 body {
-  background-color: #b22222;
+  background-color: #b22222;   /* changed background color */
   color: white;
   height: 100vh;
   display: flex;
