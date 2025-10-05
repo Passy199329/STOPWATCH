@@ -1,1 +1,1 @@
-/** help people understand the project **/
+/** Help people understand the project **/
